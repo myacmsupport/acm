@@ -12,13 +12,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ACM Scope">
 <meta property="og:url" content="https://acmscope.com/mt5-market-scanner">
-<meta property="og:title" content="MT5 Market Scanner with Multi-Timeframe Analysis | ACM Scope">
+<meta property="og:title" content="MT5 Multi-Symbol Scanner | Compare 9 Timeframes | ACM Scope">
 <meta property="og:description" content="Scan your selected MetaTrader 5 symbols across timeframes. See bullish, bearish or mixed readings and the indicators behind each verdict with ACM Scope.">
-<meta property="og:image" content="https://acmscope.com/assets/img/og-image.jpg">
+<meta property="og:image" content="https://acmscope.com/assets/img/acm-boring-mt5-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://acmscope.com/mt5-market-scanner#page", "url": "https://acmscope.com/mt5-market-scanner", "name": "MT5 Market Scanner with Multi-Timeframe Analysis | ACM Scope", "description": "Scan your selected MetaTrader 5 symbols across timeframes. See bullish, bearish or mixed readings and the indicators behind each verdict with ACM Scope.", "about": {"@id": "https://acmscope.com/#app"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does MetaTrader 5 have a built-in market scanner?", "acceptedAnswer": {"@type": "Answer", "text": "MT5 has a Market Watch list and lets you open charts and attach indicators, but it has no built-in view that scores your whole list of instruments across several timeframes at once. ACM adds that as a desktop app that reads from your running MT5 terminal."}}, {"@type": "Question", "name": "What does the ACM market scanner look at?", "acceptedAnswer": {"@type": "Answer", "text": "It runs the technical studies you choose across nine timeframes for each instrument your plan covers, and reduces them to one reading per instrument: bullish, bearish or mixed. You can open any instrument to see each study's one-line explanation and the numbers behind it."}}, {"@type": "Question", "name": "How many symbols can the scanner cover?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the plan: 1 symbol on Essential, 4 on Essential+, 16 on Pro and unlimited on Pro+. Every plan works with any instrument your MT5 broker offers."}}, {"@type": "Question", "name": "Does the scanner place trades or give trading signals?", "acceptedAnswer": {"@type": "Answer", "text": "No. ACM never places a trade and never touches your account. It reads market data through MetaTrader 5 and shows what the technical studies currently say. It is a charting and analysis tool, not financial advice."}}, {"@type": "Question", "name": "Does it work with my broker and account type?", "acceptedAnswer": {"@type": "Answer", "text": "ACM works with any MetaTrader 5 broker, on demo or live accounts. It finds the running terminal and matches your broker's symbol names automatically, including suffixes."}}, {"@type": "Question", "name": "Is the scanner available on every chart type?", "acceptedAnswer": {"@type": "Answer", "text": "The scanner and indicators work on candles, line, line with markers and step line. Heikin-Ashi, Renko and Kagi are display-only chart types, so the scanner switches off on those. It is also paused during Bar Replay so live readings never appear beside historical charts."}}]}]}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://acmscope.com/mt5-market-scanner#page", "url": "https://acmscope.com/mt5-market-scanner", "name": "MT5 Multi-Symbol Scanner | Compare 9 Timeframes | ACM Scope", "description": "Scan your selected MetaTrader 5 symbols across timeframes. See bullish, bearish or mixed readings and the indicators behind each verdict with ACM Scope.", "about": {"@id": "https://acmscope.com/#app"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does MetaTrader 5 have a built-in market scanner?", "acceptedAnswer": {"@type": "Answer", "text": "MT5 has a Market Watch list and lets you open charts and attach indicators, but it has no built-in view that scores your whole list of instruments across several timeframes at once. ACM adds that as a desktop app that reads from your running MT5 terminal."}}, {"@type": "Question", "name": "What does the ACM market scanner look at?", "acceptedAnswer": {"@type": "Answer", "text": "It runs the technical studies you choose across nine timeframes for each instrument your plan covers, and reduces them to one reading per instrument: bullish, bearish or mixed. You can open any instrument to see each study's one-line explanation and the numbers behind it."}}, {"@type": "Question", "name": "How many symbols can the scanner cover?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the plan: 1 symbol on Essential, 4 on Essential+, 16 on Pro and unlimited on Pro+. Every plan works with any instrument your MT5 broker offers."}}, {"@type": "Question", "name": "Does the scanner place trades or give trading signals?", "acceptedAnswer": {"@type": "Answer", "text": "No. ACM never places a trade and never touches your account. It reads market data through MetaTrader 5 and shows what the technical studies currently say. It is a charting and analysis tool, not financial advice."}}, {"@type": "Question", "name": "Does it work with my broker and account type?", "acceptedAnswer": {"@type": "Answer", "text": "ACM works with any MetaTrader 5 broker, on demo or live accounts. It finds the running terminal and matches your broker's symbol names automatically, including suffixes."}}, {"@type": "Question", "name": "Is the scanner available on every chart type?", "acceptedAnswer": {"@type": "Answer", "text": "The scanner and indicators work on candles, line, line with markers and step line. Heikin-Ashi, Renko and Kagi are display-only chart types, so the scanner switches off on those. It is also paused during Bar Replay so live readings never appear beside historical charts."}}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap">
@@ -177,7 +175,11 @@ a[href^="mailto"]{color:var(--acc)}
 .scanner-comparison{text-align:center;margin:0 auto 28px}.scanner-comparison h2{margin-inline:auto;max-width:29ch}.scanner-comparison p{margin:16px auto 0;max-width:65ch}
 </style>
 <script defer src="/acm-analytics.js"></script>
-<style>.acm-check{display:block;margin:12px 0;color:#bbcae2;font:14px/1.5 system-ui}a.btn{max-width:100%;white-space:normal;text-align:center;box-sizing:border-box}</style></head>
+<style>.acm-check{display:block;margin:12px 0;color:#bbcae2;font:14px/1.5 system-ui}a.btn{max-width:100%;white-space:normal;text-align:center;box-sizing:border-box}</style><meta name="twitter:title" content="MT5 Multi-Symbol Scanner | Compare 9 Timeframes | ACM Scope">
+<meta name="twitter:description" content="Scan your selected MetaTrader 5 symbols across timeframes. See bullish, bearish or mixed readings and the indicators behind each verdict with ACM Scope.">
+<meta name="twitter:image" content="https://acmscope.com/assets/img/acm-boring-mt5-share.jpg">
+
+</head>
 <body id="top">
 <header><div class="w"><a class="logo" href="/"><img src="/assets/img/acm-logo-wordmark.png" alt="ACM logo" width="720" height="210"></a><nav><a href="/#how-it-works">How it works</a><a href="/#chart-types">Chart types</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a></nav></div></header>
 
@@ -186,7 +188,7 @@ a[href^="mailto"]{color:var(--acc)}
 <div class="hh"><h1>Scan multiple MT5 symbols across timeframes</h1><div><p>Gold looks bullish on M15. Does H1 agree? Open Gold in the scanner to compare the readings behind each verdict. With Pro, you can scan up to 16 symbols from your MT5 broker.</p><a class="btn" href="https://myacmhelper.gumroad.com/l/acm-pro-30-day-trial?utm_source=acmscope.com&amp;utm_medium=website&amp;utm_campaign=mt5_market_scanner&amp;utm_content=intro">Try Pro for 30 days · $9.99</a><small class="acm-check">Windows + MT5 · One payment · No automatic renewal</small></div></div>
 </div></div>
 
-<section class="alt"><div class="w"><div class="scanner-comparison"><h2>MT5 can show you the market list. It can't tell you which ones matter.</h2><p class="note">Too many markets, too much manual checking. ACM Market Scanner shows you which symbols are worth a closer look.</p></div><div class="media scanner-demo"><video autoplay disablepictureinpicture disableremoteplayback controlslist="nofullscreen noremoteplayback nodownload" tabindex="-1" muted loop playsinline preload="none" data-playback-rate="1" aria-label="MT5 Market Watch vs ACM Market Watch" poster="/assets/video/mt5-vs-acm.webp" src="/assets/video/mt5-vs-acm.mp4"></video></div></div></section>
+<section class="alt"><div class="w"><div class="scanner-comparison"><h2>MT5 can show you the market list. It can't tell you which ones matter.</h2><p class="note">Too many markets, too much manual checking. ACM Market Scanner shows you which symbols are worth a closer look.</p></div><div class="media scanner-demo"><video autoplay disablepictureinpicture disableremoteplayback controlslist="nofullscreen noremoteplayback nodownload" tabindex="-1" muted loop playsinline preload="none" data-playback-rate="1" aria-label="MT5 Market Watch vs ACM Market Watch" poster="/assets/video/mt5-vs-acm.webp" data-acm-src="/assets/video/mt5-vs-acm.mp4"></video></div></div></section>
 
 <section><div class="w"><h2>How the ACM scanner works</h2>
 <div class="three">
@@ -197,7 +199,7 @@ a[href^="mailto"]{color:var(--acc)}
 
 <section class="alt"><div class="w"><h2>How to read the scanner verdict</h2>
 <p class="note" style="margin-top:20px;margin-bottom:32px">Most scanners show a coloured badge and leave you to trust it. In ACM you can open an instrument, pick a timeframe, and see each study's one-line explanation. Expand any row for the numbers behind it, such as crossovers, bars since a signal, or divergence age. ACM also tracks how long a reading has held and what it was before, and maps price-versus-momentum divergence across all nine timeframes in one grid.</p>
-<div class="media scanner-demo"><video autoplay disablepictureinpicture disableremoteplayback controlslist="nofullscreen noremoteplayback nodownload" tabindex="-1" muted loop playsinline preload="none" aria-label="BTCUSD scanner deep dive" poster="/assets/video/market-scanner.jpg" src="/assets/video/market-scanner.mp4"></video></div>
+<div class="media scanner-demo"><video autoplay disablepictureinpicture disableremoteplayback controlslist="nofullscreen noremoteplayback nodownload" tabindex="-1" muted loop playsinline preload="none" aria-label="BTCUSD scanner deep dive" poster="/assets/video/market-scanner.jpg" data-acm-src="/assets/video/market-scanner.mp4"></video></div>
 <p class="note">The BTCUSD walkthrough opens the scanner card and shows how to review the indicator readings behind its verdict.</p><a class="btn" href="https://myacmhelper.gumroad.com/l/acm-pro-30-day-trial?utm_source=acmscope.com&amp;utm_medium=website&amp;utm_campaign=mt5_market_scanner&amp;utm_content=demo">Try Pro for 30 days · $9.99</a>
 </div></section>
 
@@ -214,5 +216,27 @@ a[href^="mailto"]{color:var(--acc)}
 
 <footer><div class="w"><nav><a href="/#how-it-works">How it works</a> <a href="/#pricing">Pricing</a> <a href="/#faq">FAQ</a> <a href="/#requirements">Requirements</a> <a href="terms.html">Terms</a> <a href="privacy.html">Privacy</a> <a href="/#refunds">Refunds</a> <a href="eula.html">EULA</a> <a href="mailto:support@acmscope.com">Contact</a></nav>
 <p>ACM is a technical analysis and charting tool for MetaTrader 5. It does not execute trades, manage funds, or provide financial, investment, or trading advice, and it does not guarantee any outcome. Trading CFDs and leveraged instruments carries a high level of risk and may not be suitable for all investors. Past performance shown by any indicator is not indicative of future results. ACM requires MetaTrader 5 to be installed and logged in with your broker; it is not affiliated with MetaQuotes or any broker.</p></div></footer>
-</body>
+<script>
+(() => {
+ const videos = document.querySelectorAll('video[data-acm-src]');
+ function start(v) {
+   if (!v.hasAttribute('src')) {
+     v.muted = true;
+     v.src = v.dataset.acmSrc;
+     const speed = Number(v.dataset.playbackRate || 1.5);
+     v.defaultPlaybackRate = speed;
+     v.playbackRate = speed;
+   }
+   v.play().catch(() => {});
+ }
+ if (!('IntersectionObserver' in window)) { videos.forEach(start); return; }
+ const observer = new IntersectionObserver(entries => {
+   for (const entry of entries) {
+     if (entry.isIntersecting) start(entry.target);
+     else entry.target.pause();
+   }
+ }, {rootMargin:'320px 0px'});
+ videos.forEach(v => observer.observe(v));
+})();
+</script></body>
 </html>
